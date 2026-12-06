@@ -1,29 +1,31 @@
-<img alt="Header" src="https://i.ibb.co/202jRp2f/WOW.png" />
+<p align="center">
+  <a href="https://nivodigital.rs"><img src="./assets/nivo-founder-banner.png" alt="Branislav Grozdanović — Founder &amp; CTO, NIVO Digital" width="100%"></a>
+</p>
 
-# 👋 Hi, I'm Bane Grozdanovic (djkepa)
+# Branislav (Bane) Grozdanović
 
-🚀 Senior React & TypeScript Engineer
+**Founder & CTO at NIVO Digital · Software Engineer · MSc IT**
 
-Building scalable SaaS platforms, enterprise applications, and developer tooling.
+I build digital products and software systems that connect technology with real business needs. With 9+ years of hands-on engineering experience, my work spans product development, scalable application architecture, performance, developer experience and enterprise solutions.
 
-Focused on frontend architecture, performance optimization, maintainable codebases, and delivering high-quality user experiences.
+Based in Novi Sad, Serbia. Open to meaningful technical collaborations and business partnerships.
 
-9+ years of experience building production-grade applications across enterprise and product-focused teams.
+## NIVO Digital
 
-## 📌 About Me
+<p><a href="https://nivodigital.rs"><img src="./assets/nivo-logo.png" alt="NIVO Digital logo" width="86" align="right"></a></p>
 
-* 🔭 **Currently working at:** EPAM Systems as a **Senior Frontend Engineer**
-* 🌍 **Location:** Novi Sad, Serbia 🇷🇸 (EU time zone, remote-friendly)
-* ⚛️ **Specialization:** React, Next.js, TypeScript, Frontend Architecture
-* 🚀 **Experience:** SaaS Platforms, Enterprise Applications, E-commerce Systems
-* 🎤 **Open Source & Knowledge Sharing Enthusiast**
+An independent technology studio combining design, strategy and software engineering to create digital products with a clear purpose.
 
+- **Digital experiences** — premium websites, e-commerce and digital platforms.
+- **Custom software** — web, mobile and desktop applications, CRM and ERP systems.
+- **Business automation** — optimized workflows, data and system integrations.
+- **Technology partnership** — Business X-Ray discovery, architecture and continuous improvement.
 
-## ☕ Support My Work
-If my work helps you, consider supporting it ❤️
+**NIVO** — Novation · Innovation · Vision · Optimization.
 
-- [GitHub Sponsors](https://github.com/sponsors/djkepa)
-- [Buy Me a Coffee](https://buymeacoffee.com/kepa)
+[Website](https://nivodigital.rs) · [NIVO Digital on LinkedIn](https://www.linkedin.com/company/nivo-rs) · [Personal LinkedIn](https://www.linkedin.com/in/branislav-grozdanovic)
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -121,6 +123,11 @@ dsense
 - 🔹 Mentor and contributor within frontend engineering communities
 - 🔹 Creator of an **open-source library for React Custom Hooks**
 
-## 📬 Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/branislav-grozdanović)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/djkepa)
+
+## Connect
+
+- [NIVO Digital](https://nivodigital.rs) — technology studio
+- [LinkedIn — NIVO Digital](https://www.linkedin.com/company/nivo-rs)
+- [LinkedIn — Branislav Grozdanović](https://www.linkedin.com/in/branislav-grozdanovic)
+- [Personal portfolio](https://bran-dev.vercel.app/)
+- [GitHub Sponsors](https://github.com/sponsors/djkepa) · [Buy Me a Coffee](https://buymeacoffee.com/kepa)
